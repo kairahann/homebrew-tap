@@ -1,25 +1,25 @@
 # homebrew-tap
 
-Official Homebrew tap for [Agent Config Gate (cg)](https://github.com/kairahann/agent-config-gate).
+Official Homebrew tap for [Agent Config Gate (`acg`)](https://github.com/kairahann/agent-config-gate).
 
 ## Install
 
-`ash
+```bash
 brew install kairahann/tap/acg
-`
+```
 
 Or tap first:
 
-`ash
+```bash
 brew tap kairahann/tap
 brew install acg
-`
+```
 
 ## Verify
 
-`ash
+```bash
 acg --version
-`
+```
 
 ## License
 
