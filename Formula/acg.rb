@@ -1,26 +1,26 @@
 class Acg < Formula
   desc "Offline, read-only pre-merge CI gate for Antigravity, Claude Code, and OpenCode agent configurations"
   homepage "https://github.com/kairahann/agent-config-gate"
-  version "1.0.0"
+  version "1.0.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/kairahann/agent-config-gate/releases/download/v1.0.0/acg-aarch64-apple-darwin"
-      sha256 "18b85ee00e63173ba04c6fc73fa9fa2045ef3013c1587fe72283d443c1a71489"
+      url "https://github.com/kairahann/agent-config-gate/releases/download/v1.0.1/acg-aarch64-apple-darwin"
+      sha256 "813ff15f9624af8d88c918096fc7e7cae1ff7124030cbcd70cedb6e77dcc416e"
     else
-      url "https://github.com/kairahann/agent-config-gate/releases/download/v1.0.0/acg-x86_64-apple-darwin"
-      sha256 "30462096bcd68ae5163f72f36906c9830b0b41d0a2f4175895a400166041e9c0"
+      url "https://github.com/kairahann/agent-config-gate/releases/download/v1.0.1/acg-x86_64-apple-darwin"
+      sha256 "7facd19df5360f2a3d265ddd7000dcf46f3eb5eb2d81819d5b5a01695c17b11d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/kairahann/agent-config-gate/releases/download/v1.0.0/acg-aarch64-unknown-linux-musl"
-      sha256 "c44237da8de9aadd97ef602b5abe00fb268449917014422ec48cd3a5a1f1e33e"
+      url "https://github.com/kairahann/agent-config-gate/releases/download/v1.0.1/acg-aarch64-unknown-linux-musl"
+      sha256 "cbc98d07e88870ce8984f8436acb3b936d6cba34ed0bcaae941d284d407ecade"
     else
-      url "https://github.com/kairahann/agent-config-gate/releases/download/v1.0.0/acg-x86_64-unknown-linux-musl"
-      sha256 "92722017da3e707ee69a3271cf392a0ee7a7e2b212bd2d5247ca2972024a7273"
+      url "https://github.com/kairahann/agent-config-gate/releases/download/v1.0.1/acg-x86_64-unknown-linux-musl"
+      sha256 "f97b7afcfd6ed973987858cb6a1b361d7dc11e51a801a50f700b0dd519e7b3b4"
     end
   end
 
