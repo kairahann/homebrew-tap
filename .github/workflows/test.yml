@@ -54,7 +54,9 @@ jobs:
           brew install kairahann/tap/acg
           brew test kairahann/tap/acg
           acg --version
-          test "$(acg --version)" = "acg 1.0.0"
+          expected_ver="$(ruby -e 'puts File.read("Formula/acg.rb")[/^\s*version\s+"([^"]+)"/, 1]')"
+          test -n "${expected_ver}"
+          test "$(acg --version)" = "acg ${expected_ver}"
           tmp_dir="$(mktemp -d)"
           trap 'rm -rf "${tmp_dir}"' EXIT
           printf '# Smoke\nKeep changes concise.\n' > "${tmp_dir}/AGENTS.md"
